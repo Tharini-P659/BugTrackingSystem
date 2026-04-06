@@ -1,0 +1,132 @@
+{% load static %}
+<!DOCTYPE html>
+
+<style>
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.mobile-container {
+  max-width: 480px;
+  margin: auto;
+  background-color: #555;
+  height: 500px;
+  color: white;
+  border-radius: 10px;
+}
+
+.topnav {
+  overflow: hidden;
+  background-color: #333;
+  position: relative;
+}
+
+
+
+.topnav a {
+  float: left;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a.icon {
+  float: right;
+}
+
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+.active {
+  background-color: #04AA6D;
+  color: white;
+}
+</style>
+
+<body >
+
+
+
+<div class="topnav">
+  <a href="main" class="active">>>></a>
+  <div id="myLinks">
+    <a href="new">Manger Details</a>
+    <a href="Alluserdata">Project Report</a>
+    <a href="StudentsViews"> User Report</a>
+  <a href="tpro"> Task Report</a>
+    <a href="logout">Logout</a>
+  </div>
+  
+  
+    <i class="fa fa-bars"></i>
+  </a>
+</div>
+</body>
+
+
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>user profile</title>
+
+
+	<style type="text/css">
+	.table, th, td {
+  border: 3px solid white;
+  border-collapse: collapse;
+}
+th, td {
+  background-color: #96D4D4;
+}
+.b{
+	padding: 800px;
+	text-align: center;
+	padding-top: 50px;
+	font-size: 18px;
+}
+</style>
+	
+</head>
+<body style="font-size: 18px;">
+<center>	<h1 style="font-size: 50px;text-align: center;"> User Information:</h1>
+<table style="width:500px";  >
+	<tr >
+		<td>Username:</td>
+		<td>
+			<h1>{{ studentsdetails.name }}</h1>
+	    </td>
+	</tr>
+	<tr >
+		<td>Mobile:</td>
+		<td>
+			<h1>{{ studentsdetails.mobile }}</h1>
+	    </td>
+	</tr>
+	<tr >
+		<td>Organization:</td>
+		<td>
+			<h1>{{ studentsdetails.office }}</h1>
+	    </td>
+	</tr>
+	<tr >
+		<td>Bug Fixed:</td>
+		<td>
+			<h1>{{ studentsdetails.fixed }}</h1>
+	    </td>
+	</tr>
+	<tr >
+		<td>User ID</td>
+		<td>
+			<h1>{{ studentsdetails.user_id }}</h1>
+	    </td>
+	</tr>
+
+	
+</table>
+</center>
+</body>
+</html>

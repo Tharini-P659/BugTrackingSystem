@@ -1,0 +1,61 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>User profile</title>
+	<style type="text/css">
+	.table, th, td {
+  border: 1px solid white;
+  border-collapse: collapse;
+}
+th, td {
+  background-color: #96D4D4;
+}
+.b{
+	padding: 800px;
+	text-align: center;
+	padding-top: 50px;
+	font-size: 18px;
+}
+</style>
+	
+</head>
+<body class="b">
+	<h1 style="font-size: 50px;"> Student Information:</h1>
+<table style="width:500px";  >
+	{% for i in list1 %}
+	<tr >
+		<td>Username:</td>
+		<td>
+			<h1>{{ i.name }}</h1>
+	    </td>
+	</tr>
+	<tr>
+	    <td>Mobile:</td>
+	    	<td><h4>{{ i.mobile }}</h4>
+	    </td>
+	</tr>
+	<tr>
+		<td>Office</td>
+		<td>
+			<h4>{{ i.office }}</h4>
+		</td>
+	</tr>
+	<tr>
+		<td>Bug Fixed</td>
+		<td>
+			<h4>{{ i.fixed }}</h4>
+		</td>
+	</tr>
+	<tr>
+		<td>user ID</td>
+		<td> 
+			<h4>{{i.user_id}}</h4>
+		</td>
+	</tr>
+	{% endfor %}
+</table>
+</body>
+</html>

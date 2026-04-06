@@ -1,0 +1,93 @@
+{% load static %}
+<html>
+<head> 
+<link  href="{% static 'style.css' %}">
+<style>
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.mobile-container {
+  max-width: 480px;
+  margin: auto;
+  background-color: #555;
+  height: 500px;
+  color: white;
+  border-radius: 10px;
+}
+
+.topnav {
+  overflow: hidden;
+  background-color: transparent;
+  position: relative;
+}
+
+
+
+.topnav a {
+  float: left;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a.icon {
+  float: right;
+}
+
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+.active {
+  background-color: #04AA6D;
+  color: white;
+}
+</style>
+       
+        <title>Login</title>
+
+        
+    </head>
+    <div class="topnav">
+      <marquee direction="right">
+   
+  <div id="myLinks">
+    <a ><img src="{% static 'bug.gif' %}" style="width: 60px"></a>
+    <a href="login1"><b>WELCOME MANAGER PLEASE LOGIN</b></a>
+    <a><img src="{% static 'bug.gif' %}" style="width: 60px"></a>
+  </div>
+  </a>
+  </marquee>
+</div>
+<body  background="{% static 'w8.gif' %}" style="background-size: cover">
+        <form action="log" method="POST">
+        {% csrf_token %} 
+        <h1 align="center" style="color:white;padding:50px;padding-bottom:20px;padding-top: 0px;font-size:50;color:white; "> LOGIN FORM </h1>
+        <table  cellspacing="40" align="center" border="4" style="border-color:white;background-color:black">
+          
+            <tr>
+                                
+ <td  style="color:white" ><img src="{% static 'uk1.png' %}" width="50",height="50" ></td>
+            <td><input type="text"  placeholder="Username" name="name" style="height:50px;width:250px;border-width: 6px;font-family: bold;font-size: 16px" required></td>
+            </tr>  
+            <tr>
+            <td ><img src="{% static 'logo5.png' %}" width="50",height="50"></td>
+            <td ><input type="text"  placeholder="Password" name="pwd" style="height:50px;width:250px;border-width: 6px;font-family: bold;font-size: 16px" required></td>
+            </tr>
+          </table>
+             <center>
+       <input  type="reset"  style="width:100px;height: 40px; border-width:6px;border-color: gray;"> 
+  <input type="submit"  style="width:100px; height:40px; border-width:6px;border-color: grey;" >
+    </center>
+
+
+</form>
+        
+    </body>{{error}}          
+</html>
+
+
+

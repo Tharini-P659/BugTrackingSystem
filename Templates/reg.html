@@ -1,0 +1,59 @@
+
+<html>
+    <head>
+       
+        <title>register</title>
+        
+    </head>
+    <body>
+        <form  action="register1" method="POST" >
+        	{% csrf_token %}
+        <h1 align="center"> REGISTER FORM </h1>
+        <table border="10" bordercolor="black" cellspacing="25" align="center" >
+          
+            <tr>
+                                
+            <td ><b>Name</b></td>
+            <td><input type="text"  placeholder="Username" name="uname" required></td>
+            </tr>  
+            
+            <tr>
+            <td><b>Password</b></td>
+            <td><input type="text" placeholder="Password" name="upas" required>
+            
+              
+            </tr>
+            <tr>
+            <td><b>Email</b></td>
+            <td><input type="text" placeholder="Password" name="uemail" required>
+            
+              
+            </tr>
+            <tr>
+            <td><b>phone</b></td>
+            <td><input type="text" placeholder="Password" name="uphone" required>
+            
+              
+            </tr>
+            <tr>
+            <td><b>Location</b></td>
+            <td><input type="text" placeholder="Password" name="ulocation" required>
+            
+              
+            </tr>
+
+
+           </table>
+    
+
+<center>
+        <input  type="reset"  >  
+        <input type="submit"  >
+    </center>
+</form>
+        
+    </body>  {{error}}        
+</html>
+
+
+
